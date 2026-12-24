@@ -1,0 +1,120 @@
+﻿PROYECTO 6371  -  versión 0.3.0  (2026-12-24)
+
+Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
+encuentras, mejora tu equipo, tiende tu red de ganchos y arma una flotilla de
+robots. Se puede jugar en solitario o en cooperativo.
+
+CÓMO EMPEZAR
+1. Extrae el ZIP completo en una carpeta tuya (no lo abras desde dentro del ZIP).
+2. Abre "Proyecto 6371.exe". No hay instalador ni hace falta ser administrador.
+3. Windows puede avisar que no reconoce la aplicación: el ejecutable no está
+   firmado. Comprueba antes que el archivo viene de quien te lo compartió; el
+   SHA-256 publicado junto al ZIP sirve para eso.
+4. Pulsa NUEVA PARTIDA. La guía te enseña cada cosa cuando toca; Retroceso omite un paso.
+   En la pausa tienes el Manual de expedición, con todo explicado.
+La versión que tienes se lee abajo a la derecha en el menú principal.
+
+REQUISITOS
+Windows 10 u 11 de 64 bits, una tarjeta gráfica con DirectX 11 o posterior y
+2 GB libres para el juego extraído, aparte del ZIP.
+Se midió en un solo equipo: Ryzen 7 7800X3D y RTX 4070 Ti, a 1080p. No se ha
+probado en equipos modestos ni en portátiles: ahí empieza en Bajo (Ajustes,
+Gráficos), sube si va sobrado y pasa a Muy bajo si va lento.
+
+CONTROLES (se pueden cambiar en Ajustes)
+W A S D            Moverte                 Mayús      Correr
+Espacio            Saltar o soltarte       E          Interactuar
+Clic izquierdo     Excavar                 Clic der.  Gancho personal
+R                  Colocar anclaje         V          Escanear vetas
+F                  Linterna
+Q                  Volver por la ruta recomendada; mantén Q para elegir destino
+                   (superficie, último frente, punto más hondo o tus construcciones)
+Tab                Inventario              B          Árbol de expedición
+M                  Mapa                    G          Construir módulo
+X                  Marcar punto            H          Soltar caja
+Z                  Emotes y gestos         C          Primera o tercera persona
+T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
+N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámara
+1 a 0, rueda       Elegir herramienta      Esc        Pausa
+
+EL VALLE (para descansar entre excavaciones; todo se usa con E)
+- Rancho, detrás de la estación: acaricia a las vacas, los cerditos y las
+  gallinas, ordeña, da de comer, carga a los pequeños y ponles nombre.
+- Aldea: campana, molino, columpios, catalejo, trompa alpina, hoguera y la gata
+  Canela. En el lago, el bote y piedras para lanzar.
+- Club de la estación: cinco mesas de juego, a solas o en grupo.
+
+ROBOTS (se compran en el garaje de la estación)
+- Con E sobre un robot, o desde el garaje, eliges si te sigue, trabaja o descansa,
+  para él solo, los cercanos o toda la flota.
+- Topo rompe vetas, Pelusa recoge y Mulita lleva las cajas a vender: juntos ganan
+  dinero mientras tú haces otra cosa. El terminal dice qué los frena.
+
+COOPERATIVO (hasta 8 personas)
+- Todos necesitan la misma versión del juego.
+- Quien aloja: Cooperativo, Crear expedición; o, ya jugando, Pausa, Abrir al
+  cooperativo. La pausa muestra sus direcciones, con un botón para copiarlas.
+- Los demás: Cooperativo, Unirse, y escriben esa dirección y el puerto (6371 UDP).
+- La contraseña es opcional. Sin ella entra cualquiera que tenga la dirección y
+  el puerto. Se puede poner, cambiar o quitar desde la pausa con la sala abierta.
+- La primera vez que abras una sala, Windows preguntará si permites el juego en
+  la red: marca Redes privadas y acepta. No hace falta permitir las públicas.
+- En la misma red local basta la dirección local (suele empezar por 192.168 o 10).
+
+JUGAR POR INTERNET CON TAILSCALE
+El juego no usa servidores y no hace falta abrir puertos del router. Tailscale
+une los equipos como si estuvieran en la misma casa, pero instalarlo no basta:
+quien aloja tiene que dar paso a cada amigo.
+1. Cada persona instala Tailscale desde tailscale.com y entra con su cuenta.
+2. Quien aloja abre la consola de administración de Tailscale y hace una de estas
+   dos cosas con cada amigo:
+   - Compartir solo su equipo: en la lista de equipos, menú del suyo, Compartir
+     (Share), y le manda el enlace. El amigo solo ve ese equipo. Es lo más simple.
+   - Invitarlo a su red, desde la sección de usuarios.
+   Mira antes cuántas personas admite tu plan: los gratuitos tienen un límite.
+3. El amigo acepta la invitación con su propia cuenta y deja Tailscale conectado.
+4. En Unirse escribe la dirección de quien aloja que ve en su propio Tailscale
+   (empieza por 100) y el puerto.
+
+SI NO CONECTA (lo que dice el juego y qué hacer)
+"No se pudo abrir el puerto 6371..."
+   Otro programa lo usa, a veces otra copia del juego que quedó abierta. Ciérrala
+   o elige otro puerto entre 1024 y 65535 y díselo a los demás.
+"No hubo respuesta de..."
+   La dirección no es la correcta, la sala se cerró o el cortafuegos de quien
+   aloja no deja pasar al juego. Si al preguntar Windows se respondió que no:
+   Seguridad de Windows, Firewall y protección de red, Permitir una aplicación a
+   través del firewall, y marca Privada en Proyecto 6371. Si moviste la carpeta
+   del juego, Windows vuelve a preguntar. Con Tailscale, comprueba que los dos lo
+   tienen conectado y que el amigo ve el equipo de quien aloja en su lista.
+"Las versiones no coinciden..."
+   Los dos tienen que descargar el mismo ZIP. La versión está abajo a la derecha
+   en el menú principal.
+"La contraseña no es correcta." o "Demasiados intentos..."
+   Pídela otra vez: distingue mayúsculas. Tras varios fallos, espera unos segundos.
+"La expedición está llena: 8 de 8 exploradores."
+   Espera a que salga alguien. Quien aloja cuenta como uno de los ocho.
+"Se perdió la conexión. Intentando volver con el grupo..."
+   No toques nada: lo intenta durante medio minuto. Si no lo logra vuelves al menú
+   y puedes unirte otra vez; quien aloja conserva tu equipo.
+
+PARTIDAS GUARDADAS
+Se guardan solas cada dos minutos, al salir y desde la pausa. Están en
+%USERPROFILE%\AppData\LocalLow\Proyecto 6371\Proyecto 6371
+Cada partida conserva su copia anterior (.bak). Para llevarla a otro equipo
+copia esa carpeta. Al abrirla allí, el juego pregunta quién eres: elige tu
+explorador para seguir con sus mejoras y su mochila.
+Borrar el juego no borra las partidas.
+
+SI ALGO FALLA
+El registro está en esa misma carpeta: Player.log. Revísalo antes de compartirlo,
+porque puede incluir rutas de tu equipo.
+Autoprueba: abre PowerShell en esta carpeta y ejecuta
+  & ".\Proyecto 6371.exe" -autotest
+Juega sola en una partida aparte, sin tocar las tuyas, y deja su informe en
+la subcarpeta Autoprueba de la carpeta anterior. Con "-autotest rapido" tarda menos.
+Rendimiento: & ".\Proyecto 6371.exe" -medir
+Recorre varias escenas en los cinco niveles gráficos y deja una tabla en la
+subcarpeta Medicion; tarda varios minutos. No toques el teclado ni el ratón mientras trabaja.
+
+Licencias de terceros: LICENCIAS_TERCEROS.txt
