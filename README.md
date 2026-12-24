@@ -1,0 +1,35 @@
+# Proyecto 6371
+
+Juego incremental de excavación en 3D para una a ocho personas. Empiezas abriendo un círculo de tierra con las manos, en un valle alpino, y terminas a 6.371 km de profundidad, en el centro de la Tierra.
+
+Este repositorio publica solo el juego ya compilado para Windows, sus instrucciones y sus licencias. El código fuente no está aquí.
+
+## Descargar y jugar
+
+1. Descarga el ZIP de la última versión en **Releases** y el archivo `.sha256` que lo acompaña.
+2. Comprueba la descarga en PowerShell y compara el resultado con el archivo `.sha256`:
+   `Get-FileHash .\Proyecto6371_v0.3.0_Windows_x64.zip -Algorithm SHA256`
+3. Extrae el ZIP completo y abre `Proyecto 6371.exe`. No tiene instalador ni pide permisos de administrador.
+
+Windows puede avisar que no reconoce la aplicación, porque el ejecutable no está firmado.
+
+**Requisitos:** Windows 10 u 11 de 64 bits, una tarjeta gráfica con DirectX 11 o posterior y 2 GB libres para el juego extraído, aparte del ZIP.
+
+Se midió en un solo equipo (Ryzen 7 7800X3D y RTX 4070 Ti, a 1080p). No se ha probado en equipos modestos ni en portátiles: ahí conviene empezar en el nivel gráfico Bajo.
+
+## Qué hay
+
+- Diez estratos con sus propias rocas y minerales, con cuevas y criaturas a partir del segundo, y un final jugable en el centro.
+- Diez herramientas, cuatro armas y seis robots, todos con mejoras.
+- Un gancho que crece contigo: no hay ascensor. Mantén Q para elegir destino, incluido el punto más hondo que haya excavado tu grupo.
+- Un valle alpino para descansar: rancho con animales que puedes acariciar y cuidar, aldea, lago y un club con cinco juegos de mesa.
+- Primera y tercera persona (tecla C) y un mapa vertical de toda la expedición (tecla M).
+- Ocho emotes para celebrar en grupo (tecla Z), del saludo al trompo, y robots que se suman.
+- Cinco niveles gráficos, de Muy bajo a Ultra.
+- Cooperativo por dirección IP, en red local o con Tailscale, con contraseña opcional. El juego no tiene servidores ni cuentas.
+
+Para jugar por internet, quien aloja tiene que compartir su equipo de Tailscale con cada amigo o invitarlo a su red. Los pasos, los controles y qué hacer si no conecta están en `README_JUGAR_ES.txt`, dentro del ZIP.
+
+## Licencias
+
+Los recursos de terceros son CC0 u OFL. La lista completa está en `LICENCIAS_TERCEROS.txt`, dentro del ZIP. Unity es una marca de Unity Technologies.
