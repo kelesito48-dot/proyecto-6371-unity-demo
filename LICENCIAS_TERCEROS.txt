@@ -1,0 +1,183 @@
+﻿PROYECTO 6371 - LICENCIAS DE TERCEROS
+
+Los personajes, criaturas, robots, herramientas, edificios, interfaz y código del juego son propios.
+Algunos árboles, rocas, utilería y materiales del valle y de la aldea parten de los recursos CC0 citados abajo.
+De los 1242 sonidos, 680 mezclan síntesis propia con muestras CC0 de los paquetes citados abajo; los demás son síntesis propia.
+
+MATERIAL INCLUIDO
+
+- marble_cliff_05, dark_rock_02, dark_rock
+  Autor: Amal Kumar. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- tiger_rock
+  Autor: Dario Barresi. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- rock_face_03
+  Autor: Dario Barresi, Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- rock_face_04
+  Autor: Dimitrios Savva. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- SpaceGrotesk-Regular.ttf, SpaceGrotesk-Medium.ttf, SpaceGrotesk-Bold.ttf
+  Autor: Florian Karsten. Licencia: SIL OFL 1.1 (OFL.txt). Fuente: https://github.com/floriankarsten/space-grotesk
+- lichen_rock
+  Autor: Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- brown_mud_dry, rock_3, rock_06
+  Autor: Rob Tuytel. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+
+MATERIAL TRANSFORMADO
+Modelos con nueva topología, texturas horneadas o mezcladas y sonidos editados y mezclados a partir de estos recursos.
+
+- ganges_river_pebbles, marble_cliff_05, marble_cliff_03
+  Autor: Amal Kumar. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- garden_gnome
+  Autor: Bhargav Kubal. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- watering_can_metal_01
+  Autor: Charles Nderitu. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- leafy_grass
+  Autor: Charlotte Baglioni. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- gray_rocks, pine_bark
+  Autor: Dimitrios Savva. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- rock_boulder_dry, weathered_brown_planks
+  Autor: Dimitrios Savva, Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- wooden_bucket_01, wine_barrel_01
+  Autor: James Ray Cock. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- cliff_side
+  Autor: James Ray Cock, Jenelle van Heerden, Dario Barresi. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- oak_veneer_01
+  Autor: Jenelle van Heerden. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- kenney_sci-fi-sounds.zip, kenney_interface-sounds.zip, kenney_impact-sounds.zip
+  Autor: Kenney. Licencia: CC0 1.0 (License.txt en ZIP). Fuente: https://kenney.nl
+- rock_moss_set_01, rock_moss_set_02
+  Autor: Kless Gyzen. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- wicker_basket_01
+  Autor: Kuutti Siitonen. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- shrub_04
+  Autor: Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- mossy_rock, snow_02, aerial_grass_rock, tree_stump_01, dead_tree_trunk, rough_wood, castle_wall_slates, white_plaster_02, roof_slates_02, cobblestone_floor_04, bark_brown_02, green_rough_planks, rock_2
+  Autor: Rob Tuytel. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- fir_tree_01, fir_tree_01_bark, fir_tree_01_trunk_a, fir_tree_01_trunk_b, fir_tree_01_trunk_c, fir_tree_01_twig, fern_02
+  Autor: Rob Tuytel, Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- stone_fire_pit
+  Autor: Sebastian Platen. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- wooden_axe_02
+  Autor: Ulan Cabanilla. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- Rock030_1K-JPG.zip, Grass007_1K-JPG.zip, Ground062S_1K-JPG.zip
+  Autor: ambientCG. Licencia: CC0 1.0. Fuente: https://ambientcg.com
+
+MATERIAL NO INCLUIDO
+Descargado, evaluado y descartado: no está en el juego. Se cita por transparencia.
+
+- marble_cliff_04, rocky_terrain_02
+  Autor: Amal Kumar. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- wooden_lantern_01, wooden_lantern_01_glass
+  Autor: James Ray Cock. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- kenney_space-kit.zip
+  Autor: Kenney. Licencia: CC0 1.0 (License.txt en ZIP). Fuente: https://kenney.nl
+- boulder_01, shrub_02
+  Autor: Rico Cilliers. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- snow_01, aerial_rocks_01, aerial_rocks_02, rocks_ground_02_col, rocks_ground_02, tree_bark_03
+  Autor: Rob Tuytel. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- large_castle_door
+  Autor: Tina. Licencia: CC0 1.0. Fuente: https://polyhaven.com
+- Ground037_1K-JPG.zip, Porcelain001_1K-JPG.zip, Tiles101_1K-JPG.zip
+  Autor: ambientCG. Licencia: CC0 1.0. Fuente: https://ambientcg.com
+
+MOTOR Y PAQUETES
+
+- Unity 6 y sus paquetes (Universal RP, Input System, Burst, Collections, Mathematics, Netcode for GameObjects y Transport).
+  Copyright Unity Technologies. Unity Companion License y condiciones de Unity: https://unity.com/legal
+
+========================================================================
+SIL OPEN FONT LICENSE - SPACE GROTESK
+========================================================================
+
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
