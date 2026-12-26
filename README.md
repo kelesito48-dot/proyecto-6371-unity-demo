@@ -8,7 +8,7 @@ Este repositorio publica solo el juego ya compilado para Windows, sus instruccio
 
 1. Descarga el ZIP de la última versión en **Releases** y el archivo `.sha256` que lo acompaña.
 2. Comprueba la descarga en PowerShell y compara el resultado con el archivo `.sha256`:
-   `Get-FileHash .\Proyecto6371_v0.3.0_Windows_x64.zip -Algorithm SHA256`
+   `Get-FileHash .\Proyecto6371_v0.4.0_Windows_x64.zip -Algorithm SHA256`
 3. Extrae el ZIP completo y abre `Proyecto 6371.exe`. No tiene instalador ni pide permisos de administrador.
 
 Windows puede avisar que no reconoce la aplicación, porque el ejecutable no está firmado.
@@ -24,9 +24,10 @@ Se midió en un solo equipo (Ryzen 7 7800X3D y RTX 4070 Ti, a 1080p). No se ha p
 - Un gancho que crece contigo: no hay ascensor. Mantén Q para elegir destino, incluido el punto más hondo que haya excavado tu grupo.
 - Un valle alpino para descansar: rancho con animales que puedes acariciar y cuidar, aldea, lago y un club con cinco juegos de mesa.
 - Primera y tercera persona (tecla C) y un mapa vertical de toda la expedición (tecla M).
-- Ocho emotes para celebrar en grupo (tecla Z), del saludo al trompo, y robots que se suman.
+- Diez emotes para el grupo (tecla Z), del saludo al trompo, con dos de humor gamberro: regar a tus amigos y fumar mientras picas. Los robots se suman a algunos.
 - Cinco niveles gráficos, de Muy bajo a Ultra.
-- Cooperativo por dirección IP, en red local o con Tailscale, con contraseña opcional. El juego no tiene servidores ni cuentas.
+- Volcanes que estallan, criaturas con barra de vida que sueltan mineral, y una mochila que se queda donde caes hasta que vuelvas por ella.
+- Cooperativo por dirección IP, en red local o con Tailscale, con contraseña opcional, sala de espera y lista de jugadores con país y ping. El juego no tiene servidores ni cuentas.
 
 Para jugar por internet, quien aloja tiene que compartir su equipo de Tailscale con cada amigo o invitarlo a su red. Los pasos, los controles y qué hacer si no conecta están en `README_JUGAR_ES.txt`, dentro del ZIP.
 
