@@ -1,7 +1,7 @@
-﻿PROYECTO 6371  -  versión 0.4.0  (2026-12-25)
+﻿PROYECTO 6371  -  versión 0.5.0  (2026-12-26)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
-encuentras, mejora tu equipo, tiende tu red de ganchos y arma una flotilla de
+encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
 robots. Se puede jugar en solitario o en cooperativo.
 
 CÓMO EMPEZAR
@@ -23,19 +23,20 @@ Gráficos), sube si va sobrado y pasa a Muy bajo si va lento.
 
 CONTROLES (se pueden cambiar en Ajustes)
 W A S D            Moverte                 Mayús      Correr
-Espacio            Saltar o soltarte       E          Interactuar
-Clic izquierdo     Excavar                 Clic der.  Gancho personal
+Espacio            Saltar; mantén: jetpack E          Interactuar
+Clic izquierdo     Excavar o golpear       Alt        Esquivar
 R                  Colocar anclaje         V          Escanear vetas
 F                  Linterna
-Q                  Volver por la ruta recomendada; mantén Q para elegir destino
-                   (superficie, último frente, punto más hondo o tus construcciones)
+Q                  Cable: a la estación, o de vuelta al frente. Mantén Q para elegir
+                   destino (un amigo, el punto más hondo, tus construcciones…)
 Tab                Inventario              B          Árbol de expedición
 M                  Mapa                    G          Construir módulo
 X                  Marcar punto            H          Soltar caja
 Z                  Emotes y gestos         C          Primera o tercera persona
 T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
 N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámara
-Bloq Mayús         Agacharte               P          Ver a los jugadores
+Bloq Mayús         Agacharte o deslizarte  P          Ver a los jugadores
+J                  Llamar a tus robots     Y          Radio del grupo (se compra)
 1 a 0, rueda       Elegir herramienta      Esc        Pausa
 
 EL VALLE (para descansar entre excavaciones; todo se usa con E)
@@ -44,21 +45,25 @@ EL VALLE (para descansar entre excavaciones; todo se usa con E)
 - Aldea: campana, molino, columpios, catalejo, trompa alpina, hoguera y la gata
   Canela. En el lago, el bote y piedras para lanzar.
 - Club de la estación: cinco mesas de juego, a solas o en grupo.
+- Castillete de la campana: un recorrido de saltos con cronómetro y récord.
 
 ROBOTS (se compran en el garaje de la estación)
 - Con E sobre un robot, o desde el garaje, eliges si te sigue, trabaja o descansa,
   para él solo, los cercanos o toda la flota.
-- Topo rompe vetas, Pelusa recoge y Mulita lleva las cajas a vender: juntos ganan
-  dinero mientras tú haces otra cosa. El terminal dice qué los frena.
+- Topo cava, Pelusa recoge y te llena la mochila, y Mulita lleva las cajas a
+  vender. Desde que los compras van contigo. En el garaje se venden por la mitad.
 
 SI LA MOCHILA SE LLENA
 Vende o guarda. Si es barro que no quieres, abre el inventario (Tab), elige el
 mineral y pulsa Tirar la mitad o Tirar todo. Lo que tiras se pierde.
 
+CADA PUESTO TIENE UN BOTÓN «GUÍA»: para qué sirve, cómo se usa y por qué conviene.
+
 SI TE QUEDAS SIN VIDA
-Vuelves a un punto seguro y tu mochila se queda donde caíste, con todo dentro. El
-mapa y una etiqueta con la distancia te llevan hasta ella; se recoge con E. En
-grupo la puede recoger cualquiera. El dinero y las mejoras no se pierden.
+Vuelves a un punto seguro. Pierdes la mitad de lo que llevabas; la otra mitad se
+queda en tu mochila, donde caíste. El mapa y una etiqueta con la distancia te
+llevan hasta ella; se recoge con E. En grupo la puede recoger cualquiera. El
+dinero y las mejoras no se pierden.
 Los volcanes avisan antes de estallar: sal del aro y de las marcas del suelo.
 
 COOPERATIVO (hasta 8 personas)
