@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.3.0  (2026-12-24)
+﻿PROYECTO 6371  -  versión 0.4.0  (2026-12-25)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de ganchos y arma una flotilla de
@@ -35,6 +35,7 @@ X                  Marcar punto            H          Soltar caja
 Z                  Emotes y gestos         C          Primera o tercera persona
 T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
 N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámara
+Bloq Mayús         Agacharte               P          Ver a los jugadores
 1 a 0, rueda       Elegir herramienta      Esc        Pausa
 
 EL VALLE (para descansar entre excavaciones; todo se usa con E)
@@ -50,15 +51,28 @@ ROBOTS (se compran en el garaje de la estación)
 - Topo rompe vetas, Pelusa recoge y Mulita lleva las cajas a vender: juntos ganan
   dinero mientras tú haces otra cosa. El terminal dice qué los frena.
 
+SI LA MOCHILA SE LLENA
+Vende o guarda. Si es barro que no quieres, abre el inventario (Tab), elige el
+mineral y pulsa Tirar la mitad o Tirar todo. Lo que tiras se pierde.
+
+SI TE QUEDAS SIN VIDA
+Vuelves a un punto seguro y tu mochila se queda donde caíste, con todo dentro. El
+mapa y una etiqueta con la distancia te llevan hasta ella; se recoge con E. En
+grupo la puede recoger cualquiera. El dinero y las mejoras no se pierden.
+Los volcanes avisan antes de estallar: sal del aro y de las marcas del suelo.
+
 COOPERATIVO (hasta 8 personas)
 - Todos necesitan la misma versión del juego.
-- Quien aloja: Cooperativo, Crear expedición; o, ya jugando, Pausa, Abrir al
-  cooperativo. La pausa muestra sus direcciones, con un botón para copiarlas.
+- Quien aloja: Cooperativo, Crear expedición. Se abre una sala de espera donde
+  van entrando los demás; el mundo está quieto hasta que pulsa COMENZAR. Quien
+  llegue tarde también puede entrar. Ya jugando: Pausa, Abrir al cooperativo. La pausa muestra sus direcciones, con un botón para copiarlas.
 - Los demás: Cooperativo, Unirse, y escriben esa dirección y el puerto (6371 UDP).
 - La contraseña es opcional. Sin ella entra cualquiera que tenga la dirección y
   el puerto. Se puede poner, cambiar o quitar desde la pausa con la sala abierta.
 - La primera vez que abras una sala, Windows preguntará si permites el juego en
   la red: marca Redes privadas y acepta. No hace falta permitir las públicas.
+- La sala y la lista (tecla P) muestran el país y el ping de cada persona. El país
+  sale de la región de Windows; en Ajustes, Juego se puede cambiar u ocultar.
 - En la misma red local basta la dirección local (suele empezar por 192.168 o 10).
 
 JUGAR POR INTERNET CON TAILSCALE
@@ -87,6 +101,9 @@ SI NO CONECTA (lo que dice el juego y qué hacer)
    través del firewall, y marca Privada en Proyecto 6371. Si moviste la carpeta
    del juego, Windows vuelve a preguntar. Con Tailscale, comprueba que los dos lo
    tienen conectado y que el amigo ve el equipo de quien aloja en su lista.
+   Si el "ping" de Tailscale responde pero el juego no entra, la red de quien aloja
+   tiene reglas de acceso (Access controls) que solo dejan pasar ciertos puertos:
+   aloja en uno de los permitidos (por ejemplo 7777) y que todos escriban ese.
 "Las versiones no coinciden..."
    Los dos tienen que descargar el mismo ZIP. La versión está abajo a la derecha
    en el menú principal.
