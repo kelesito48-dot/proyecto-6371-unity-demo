@@ -8,7 +8,7 @@ Este repositorio publica solo el juego ya compilado para Windows, sus instruccio
 
 1. Descarga el ZIP de la última versión en **Releases** y el archivo `.sha256` que lo acompaña.
 2. Comprueba la descarga en PowerShell y compara el resultado con el archivo `.sha256`:
-   `Get-FileHash .\Proyecto6371_v0.5.0_Windows_x64.zip -Algorithm SHA256`
+   `Get-FileHash .\Proyecto6371_v0.6.0_Windows_x64.zip -Algorithm SHA256`
 3. Extrae el ZIP completo y abre `Proyecto 6371.exe`. No tiene instalador ni pide permisos de administrador.
 
 Windows puede avisar que no reconoce la aplicación, porque el ejecutable no está firmado.
@@ -19,8 +19,10 @@ Se midió en un solo equipo (Ryzen 7 7800X3D y RTX 4070 Ti, a 1080p). No se ha p
 
 ## Qué hay
 
-- Diez estratos con sus propias rocas y minerales, con criaturas a partir del segundo, cavernas con cáscara y escenas escondidas, 83 piezas de colección y un final jugable en el centro.
-- Diez herramientas, cuatro armas y seis robots, todos con mejoras.
+- Una historia de dos minutos para empezar, que se puede saltar, y una foto del grupo en la que cada quien arregla su personaje.
+- Diez estratos con sus propias rocas y minerales, con criaturas a partir del segundo, cavernas enormes con cáscara y escenas escondidas, 83 piezas de colección y un final jugable en el centro.
+- Diez herramientas que se abren con dinero y, desde la tercera, con piezas de las criaturas que vences; cuatro armas y seis robots, todos con mejoras, y módulos de campo con una ficha que explica cada uno.
+- Peleas con guardia, parada, esquiva y fijar objetivo, contra catorce especies de criaturas que avisan antes de golpear.
 - Un jetpack que se mejora y un cable para viajar: no hay ascensor. Q lleva a la estación; mantenla para elegir destino, incluido un amigo o el punto más hondo de tu grupo.
 - Un valle alpino para descansar: rancho con animales que puedes acariciar y cuidar, aldea, lago, un club con cinco juegos de mesa y un recorrido de saltos con cronómetro.
 - Primera y tercera persona (tecla C) y un mapa vertical de toda la expedición (tecla M).
