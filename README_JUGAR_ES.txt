@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.5.0  (2026-12-26)
+﻿PROYECTO 6371  -  versión 0.6.0  (2026-12-27)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -12,6 +12,10 @@ CÓMO EMPEZAR
    SHA-256 publicado junto al ZIP sirve para eso.
 4. Pulsa NUEVA PARTIDA. La guía te enseña cada cosa cuando toca; Retroceso omite un paso.
    En la pausa tienes el Manual de expedición, con todo explicado.
+5. Una partida nueva abre con una historia de dos minutos (mantén Espacio para
+   saltarla) y una foto: arregla tu personaje, pulsa LISTO y empieza la partida.
+   En grupo se dispara cuando todos están listos. La historia se puede volver a
+   ver desde el menú principal o el manual.
 La versión que tienes se lee abajo a la derecha en el menú principal.
 
 REQUISITOS
@@ -35,6 +39,7 @@ X                  Marcar punto            H          Soltar caja
 Z                  Emotes y gestos         C          Primera o tercera persona
 T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
 N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámara
+Clic derecho       Cubrirte con la espada  Clic central  Fijar a una criatura
 Bloq Mayús         Agacharte o deslizarte  P          Ver a los jugadores
 J                  Llamar a tus robots     Y          Radio del grupo (se compra)
 1 a 0, rueda       Elegir herramienta      Esc        Pausa
@@ -52,6 +57,23 @@ ROBOTS (se compran en el garaje de la estación)
   para él solo, los cercanos o toda la flota.
 - Topo cava, Pelusa recoge y te llena la mochila, y Mulita lleva las cajas a
   vender. Desde que los compras van contigo. En el garaje se venden por la mitad.
+
+MÓDULOS (desde la roca compacta, a 120 m)
+Ábrelos en el árbol (B) y colócalos bajo tierra con G. Depósito guarda cajas,
+Terminal vende sin subir, Taller mejora herramientas, Garaje recarga robots,
+Almacén guarda tu mochila y Baliza da luz y un sitio seguro. El botón Guía de
+Construir enseña cada uno en marcha y qué robot lo aprovecha.
+
+PELEAR
+Cúbrete justo antes del golpe y lo paras entero; si te cubres antes, entra una
+parte. Solo cubre de frente. Con las manos vacías, un clic frente a otra persona
+le da un empujón de broma.
+
+PIEZAS DE CRIATURA
+Desde el percutor, cada herramienta de excavar pide unas pocas piezas además de
+dinero. Las deja la criatura que vences y valen para todo el grupo. Bajo tierra,
+la flecha ámbar lleva a la que te falta, y el Taller dice cuántas llevas. En la
+dificultad «Tranquila» no se piden.
 
 SI LA MOCHILA SE LLENA
 Vende o guarda. Si es barro que no quieres, abre el inventario (Tab), elige el
