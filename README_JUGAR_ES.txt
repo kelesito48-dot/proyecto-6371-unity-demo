@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.6.0  (2026-12-27)
+﻿PROYECTO 6371  -  versión 0.7.0  (2026-12-27)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -55,8 +55,9 @@ EL VALLE (para descansar entre excavaciones; todo se usa con E)
 ROBOTS (se compran en el garaje de la estación)
 - Con E sobre un robot, o desde el garaje, eliges si te sigue, trabaja o descansa,
   para él solo, los cercanos o toda la flota.
-- Topo cava, Pelusa recoge y te llena la mochila, y Mulita lleva las cajas a
-  vender. Desde que los compras van contigo. En el garaje se venden por la mitad.
+- Topo cava, Mulita lleva a vender lo que hay en los depósitos y Pelusa junta el
+  mineral suelto, lo compacta y lo deja en el depósito. Se compran en ese orden.
+  Van contigo desde que los compras. En el garaje se venden por la mitad.
 
 MÓDULOS (desde la roca compacta, a 120 m)
 Ábrelos en el árbol (B) y colócalos bajo tierra con G. Depósito guarda cajas,
@@ -65,15 +66,24 @@ Almacén guarda tu mochila y Baliza da luz y un sitio seguro. El botón Guía de
 Construir enseña cada uno en marcha y qué robot lo aprovecha.
 
 PELEAR
-Cúbrete justo antes del golpe y lo paras entero; si te cubres antes, entra una
-parte. Solo cubre de frente. Con las manos vacías, un clic frente a otra persona
-le da un empujón de broma.
+Dentro de una caverna habitada se enciende el modo de batalla: un escudo por
+encima de la vida, que se recarga si pasas unos segundos sin recibir golpes, y
+movimientos con la espada en la mano: Q embestida, R molinete, V mandoble,
+G (mantener) filo cargado y X danza de filos. Se abren y mejoran en la rama
+Combate del árbol; sin ella, las criaturas de abajo te vencen de un golpe.
+Un paso al lado no basta: el aro del suelo sigue a quien van a atacar. Esquiva
+(Alt) justo antes del golpe, o cúbrete y lo paras entero; si te cubres antes,
+entra una parte. Solo cubre de frente. Al salir de la caverna, la batalla se
+apaga. Con las manos vacías, un clic frente a otra persona le da un empujón de
+broma.
 
 PIEZAS DE CRIATURA
-Desde el percutor, cada herramienta de excavar pide unas pocas piezas además de
-dinero. Las deja la criatura que vences y valen para todo el grupo. Bajo tierra,
-la flecha ámbar lleva a la que te falta, y el Taller dice cuántas llevas. En la
-dificultad «Tranquila» no se piden.
+Desde el percutor, cada herramienta de excavar pide piezas además de dinero, y
+cada una pide más que la anterior. La criatura vencida las deja en el suelo: se
+recogen, van en la mochila y se pueden vender o tirar. Cuentan las de todo el
+grupo y las del almacén de la estación; al vender se respetan las que hacen
+falta. Bajo tierra, la flecha ámbar lleva a la que te falta, y el Taller dice
+cuántas llevas. En la dificultad «Tranquila» no se piden.
 
 SI LA MOCHILA SE LLENA
 Vende o guarda. Si es barro que no quieres, abre el inventario (Tab), elige el
