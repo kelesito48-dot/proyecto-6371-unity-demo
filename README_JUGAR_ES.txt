@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.7.0  (2026-12-27)
+﻿PROYECTO 6371  -  versión 0.8.0  (2026-12-28)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -20,7 +20,7 @@ La versión que tienes se lee abajo a la derecha en el menú principal.
 
 REQUISITOS
 Windows 10 u 11 de 64 bits, una tarjeta gráfica con DirectX 11 o posterior y
-2 GB libres para el juego extraído, aparte del ZIP.
+2,5 GB libres para el juego extraído, aparte del ZIP.
 Se midió en un solo equipo: Ryzen 7 7800X3D y RTX 4070 Ti, a 1080p. No se ha
 probado en equipos modestos ni en portátiles: ahí empieza en Bajo (Ajustes,
 Gráficos), sube si va sobrado y pasa a Muy bajo si va lento.
@@ -42,7 +42,11 @@ N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámar
 Clic derecho       Cubrirte con la espada  Clic central  Fijar a una criatura
 Bloq Mayús         Agacharte o deslizarte  P          Ver a los jugadores
 J                  Llamar a tus robots     Y          Radio del grupo (se compra)
-1 a 0, rueda       Elegir herramienta      Esc        Pausa
+I                  Tableta de robots       U          Sacar una caja del almacén
+1 a 0              Elegir herramienta      Esc        Pausa
+Rueda              Tamaño del hueco (con un arma: cambiar de arma)
+Mayús y rueda      Cambiar de herramienta sin usar los números
+Clic der. y rueda  Cuánto se hunde el hueco
 
 EL VALLE (para descansar entre excavaciones; todo se usa con E)
 - Rancho, detrás de la estación: acaricia a las vacas, los cerditos y las
@@ -55,15 +59,19 @@ EL VALLE (para descansar entre excavaciones; todo se usa con E)
 ROBOTS (se compran en el garaje de la estación)
 - Con E sobre un robot, o desde el garaje, eliges si te sigue, trabaja o descansa,
   para él solo, los cercanos o toda la flota.
-- Topo cava, Mulita lleva a vender lo que hay en los depósitos y Pelusa junta el
-  mineral suelto, lo compacta y lo deja en el depósito. Se compran en ese orden.
-  Van contigo desde que los compras. En el garaje se venden por la mitad.
+- Topito cava, aspira el mineral, lo prensa en cajas y las deja en un depósito:
+  sin un depósito cerca no trabaja. Mulita lleva esas cajas a un terminal y las
+  vende. Coloso y Muloso hacen lo mismo en lo más hondo y a lo grande.
+- La tableta (I) enseña qué hace cada uno y a dónde van las cajas, y ahí les das
+  órdenes y les marcas una zona.
+- Las mejoras se compran una a una en el garaje. Pelusa, Farol y Zancudo se
+  retiraron: si los tenías, se te devolvió lo pagado.
 
 MÓDULOS (desde la roca compacta, a 120 m)
 Ábrelos en el árbol (B) y colócalos bajo tierra con G. Depósito guarda cajas,
-Terminal vende sin subir, Taller mejora herramientas, Garaje recarga robots,
-Almacén guarda tu mochila y Baliza da luz y un sitio seguro. El botón Guía de
-Construir enseña cada uno en marcha y qué robot lo aprovecha.
+Terminal vende sin subir, Taller mejora herramientas, Garaje es para tus robots
+y Almacén guarda tu mochila (E) y te da cajas (U). Depósito y Almacén se amplían
+cuatro veces. El botón Guía de Construir enseña cada uno en marcha.
 
 PELEAR
 Dentro de una caverna habitada se enciende el modo de batalla: un escudo por
