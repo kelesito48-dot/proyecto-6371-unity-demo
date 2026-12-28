@@ -2,7 +2,7 @@
 
 Los personajes, criaturas, robots, herramientas, edificios, interfaz y código del juego son propios.
 Algunos árboles, rocas, utilería y materiales del valle y de la aldea parten de los recursos CC0 citados abajo.
-De los 1800 sonidos, 940 mezclan síntesis propia con muestras CC0 de los paquetes citados abajo; los demás son síntesis propia.
+De los 1830 sonidos, 956 mezclan síntesis propia con muestras CC0 de los paquetes citados abajo; los demás son síntesis propia.
 
 MATERIAL INCLUIDO
 
