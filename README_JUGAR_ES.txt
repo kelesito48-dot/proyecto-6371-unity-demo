@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.9.0  (2026-12-29)
+﻿PROYECTO 6371  -  versión 0.10.0  (2026-12-29)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -28,7 +28,9 @@ Gráficos), sube si va sobrado y pasa a Muy bajo si va lento.
 CONTROLES (se pueden cambiar en Ajustes)
 W A S D            Moverte                 Mayús      Correr
 Espacio            Saltar; mantén: jetpack E          Interactuar
-Clic izquierdo     Excavar o golpear       Alt        Esquivar
+Clic izquierdo     Excavar o golpear
+Alt                Con una herramienta: picar en cuadrado o en redondo.
+                   Con el arma en la mano: esquivar
 R                  Colocar anclaje         V          Escanear vetas
 F                  Linterna
 Q                  Cable: a la estación, o de vuelta al frente. Mantén Q para elegir
@@ -48,6 +50,8 @@ I                  Tableta de robots       U          Sacar una caja del almacé
 Rueda              Tamaño del hueco (con un arma: cambiar de arma)
 Mayús y rueda      Cambiar de herramienta sin usar los números
 Clic der. y rueda  Cuánto se hunde el hueco
+El hueco cuadrado deja el suelo plano y las paredes rectas: es el mejor para
+hacer sitio a una base.
 
 EL VALLE (para descansar entre excavaciones; todo se usa con E)
 - Rancho, detrás de la estación: acaricia a las vacas, los cerditos y las
@@ -63,6 +67,9 @@ ROBOTS (se compran en el garaje de la estación)
 - Topito cava en lo más hondo que puede, aspira el mineral, lo prensa en cajas y
   las deja en el almacén más cercano: sin un almacén no trabaja. Mulita lleva esas
   cajas al terminal más cercano y las vende. Coloso y Muloso hacen lo mismo en lo más hondo y a lo grande.
+- Las cajas que prensa un robot se pagan un 50 % más, las venda Mulita o las lleves
+  tú en brazos a un terminal. Una de cada doce sale dorada y vale por tres. Si
+  pasas una a la mochila pierde el extra.
 - La tableta (I) enseña qué hace cada uno y a dónde van las cajas, y ahí les das
   órdenes y les marcas una zona.
 - Las mejoras se compran una a una en el garaje. Pelusa, Farol y Zancudo se
@@ -71,7 +78,8 @@ ROBOTS (se compran en el garaje de la estación)
 MÓDULOS (desde la roca compacta, a 120 m)
 Ábrelos en el árbol (B) y colócalos bajo tierra con G. Almacén guarda tu
 mochila (E) y las cajas de los robots, y te las da (U); se amplía cuatro veces.
-Terminal vende sin subir, Taller mejora herramientas y Garaje es para tus robots. El botón Guía de Construir enseña cada uno en marcha.
+Terminal vende sin subir, Taller mejora herramientas, Armería mejora tus armas y
+Garaje es para tus robots. Taller y Armería se abren juntos. El botón Guía de Construir enseña cada uno en marcha.
 
 PELEAR
 Dentro de una caverna habitada se enciende el modo de batalla: un escudo por
