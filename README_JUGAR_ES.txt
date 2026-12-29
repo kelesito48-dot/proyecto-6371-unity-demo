@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.8.0  (2026-12-28)
+﻿PROYECTO 6371  -  versión 0.9.0  (2026-12-29)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -36,11 +36,12 @@ Q                  Cable: a la estación, o de vuelta al frente. Mantén Q para 
 Tab                Inventario              B          Árbol de expedición
 M                  Mapa                    G          Construir módulo
 X                  Marcar punto            H          Soltar caja
-Z                  Emotes y gestos         C          Primera o tercera persona
+Z                  Emotes y gestos         C          Agacharte; mantén: deslizarte
 T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
-N                  Cambiar de hombro       C y rueda  Acercar o alejar la cámara
+N                  Cambiar de hombro       P          Ver a los jugadores
 Clic derecho       Cubrirte con la espada  Clic central  Fijar a una criatura
-Bloq Mayús         Agacharte o deslizarte  P          Ver a los jugadores
+Bloq Mayús         Primera o tercera persona. Mantenla y gira la rueda para acercar o
+                   alejar la cámara
 J                  Llamar a tus robots     Y          Radio del grupo (se compra)
 I                  Tableta de robots       U          Sacar una caja del almacén
 1 a 0              Elegir herramienta      Esc        Pausa
@@ -59,19 +60,18 @@ EL VALLE (para descansar entre excavaciones; todo se usa con E)
 ROBOTS (se compran en el garaje de la estación)
 - Con E sobre un robot, o desde el garaje, eliges si te sigue, trabaja o descansa,
   para él solo, los cercanos o toda la flota.
-- Topito cava, aspira el mineral, lo prensa en cajas y las deja en un depósito:
-  sin un depósito cerca no trabaja. Mulita lleva esas cajas a un terminal y las
-  vende. Coloso y Muloso hacen lo mismo en lo más hondo y a lo grande.
+- Topito cava en lo más hondo que puede, aspira el mineral, lo prensa en cajas y
+  las deja en el almacén más cercano: sin un almacén no trabaja. Mulita lleva esas
+  cajas al terminal más cercano y las vende. Coloso y Muloso hacen lo mismo en lo más hondo y a lo grande.
 - La tableta (I) enseña qué hace cada uno y a dónde van las cajas, y ahí les das
   órdenes y les marcas una zona.
 - Las mejoras se compran una a una en el garaje. Pelusa, Farol y Zancudo se
   retiraron: si los tenías, se te devolvió lo pagado.
 
 MÓDULOS (desde la roca compacta, a 120 m)
-Ábrelos en el árbol (B) y colócalos bajo tierra con G. Depósito guarda cajas,
-Terminal vende sin subir, Taller mejora herramientas, Garaje es para tus robots
-y Almacén guarda tu mochila (E) y te da cajas (U). Depósito y Almacén se amplían
-cuatro veces. El botón Guía de Construir enseña cada uno en marcha.
+Ábrelos en el árbol (B) y colócalos bajo tierra con G. Almacén guarda tu
+mochila (E) y las cajas de los robots, y te las da (U); se amplía cuatro veces.
+Terminal vende sin subir, Taller mejora herramientas y Garaje es para tus robots. El botón Guía de Construir enseña cada uno en marcha.
 
 PELEAR
 Dentro de una caverna habitada se enciende el modo de batalla: un escudo por
@@ -82,8 +82,8 @@ Combate del árbol; sin ella, las criaturas de abajo te vencen de un golpe.
 Un paso al lado no basta: el aro del suelo sigue a quien van a atacar. Esquiva
 (Alt) justo antes del golpe, o cúbrete y lo paras entero; si te cubres antes,
 entra una parte. Solo cubre de frente. Al salir de la caverna, la batalla se
-apaga. Con las manos vacías, un clic frente a otra persona le da un empujón de
-broma.
+apaga. Con las manos vacías y la mira puesta en otra persona, un clic le da un
+empujón de broma.
 
 PIEZAS DE CRIATURA
 Desde el percutor, cada herramienta de excavar pide piezas además de dinero, y
