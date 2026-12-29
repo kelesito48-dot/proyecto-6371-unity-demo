@@ -8,7 +8,7 @@ Este repositorio publica solo el juego ya compilado para Windows, sus instruccio
 
 1. Descarga el ZIP de la última versión en **Releases** y el archivo `.sha256` que lo acompaña.
 2. Comprueba la descarga en PowerShell y compara el resultado con el archivo `.sha256`:
-   `Get-FileHash .\Proyecto6371_v0.8.0_Windows_x64.zip -Algorithm SHA256`
+   `Get-FileHash .\Proyecto6371_v0.9.0_Windows_x64.zip -Algorithm SHA256`
 3. Extrae el ZIP completo y abre `Proyecto 6371.exe`. No tiene instalador ni pide permisos de administrador.
 
 Windows puede avisar que no reconoce la aplicación, porque el ejecutable no está firmado.
