@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.11.0  (2026-12-30)
+﻿PROYECTO 6371  -  versión 0.11.1  (2026-12-30)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
