@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.11.2  (2026-12-30)
+﻿PROYECTO 6371  -  versión 0.12.0  (2026-12-30)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -14,6 +14,7 @@ CÓMO EMPEZAR
    En la pausa tienes el Manual de expedición, con todo explicado.
 5. Una partida nueva abre con una historia de dos minutos (mantén Espacio para
    saltarla) y una foto: arregla tu personaje, pulsa LISTO y empieza la partida.
+   Después se cambia cuando quieras en la pausa o el inventario, «Mi personaje».
    En grupo se dispara cuando todos están listos. La historia se puede volver a
    ver desde el menú principal o el manual.
 La versión que tienes se lee abajo a la derecha en el menú principal.
@@ -38,15 +39,15 @@ Q                  Cable: a la estación, o de vuelta al frente. Mantén Q para 
 Tab                Inventario              B          Árbol de expedición
 M                  Mapa                    G          Construir módulo
 X                  Marcar punto            H          Soltar caja
-Z                  Emotes y gestos         C          Agacharte; mantén: deslizarte
-T                  Hablar                  Ctrl izq.  Sacar o guardar el arma
+Z                  Emotes y muecas         C          Agacharte; mantén: deslizarte
+T                  Mantén para hablar      Ctrl izq.  Sacar o guardar el arma
 N                  Cambiar de hombro       P          Ver a los jugadores
 Clic derecho       Cubrirte con la espada  Clic central  Fijar a una criatura
 Bloq Mayús         Primera o tercera persona. Mantenla y gira la rueda para acercar o
                    alejar la cámara
-J                  Llamar a tus robots     Y          Radio del grupo (se compra)
-I                  Tableta de robots       U          Sacar una caja del almacén
-1 a 0              Elegir herramienta      Esc        Pausa
+J                  Llamar a tus robots     I          Tableta de robots
+U                  Sacar una caja          1 a 0      Elegir herramienta
+Esc                Pausa
 Rueda              Tamaño del hueco (con un arma: cambiar de arma)
 Mayús y rueda      Cambiar de herramienta sin usar los números
 Clic der. y rueda  Cuánto se hunde el hueco
@@ -60,7 +61,10 @@ EL VALLE (para descansar entre excavaciones; todo se usa con E)
   Canela. En el lago, el bote y piedras para lanzar.
 - Club de la estación: cinco mesas de juego y tragamonedas, a solas o en
   grupo. El blackjack y las tragamonedas usan el dinero de la expedición, el
-  del juego; nunca hay dinero real.
+  del juego; nunca hay dinero real. En la barra hay cerveza a $5: con cuatro
+  seguidas te mareas unos diez segundos.
+- Torre de observación: trompeta, ukelele y acordeón, gratis y para todos. Mira
+  hacia arriba para tocar agudo y hacia abajo para tocar grave.
 - Castillete de la campana: un recorrido de saltos con cronómetro y récord.
 
 ROBOTS (se compran en el garaje de la estación)
@@ -88,10 +92,10 @@ Es de todo el grupo. Cada capa que alcanzas abre mejoras nuevas y deja subir de
 nivel las seis tarjetas de arriba. «Próxima meta» dice qué te conviene ahora.
 Con 2, 4 y todas las mejoras de una rama hay un premio.
 
-TRAJE DE PROFUNDIDAD (entre 130 y 500 km)
-El manto superior quema y aplasta. Hay cuatro límites: al pasar uno sin su
-mejora vas más lento y luego pierdes vida. Sube un poco y te recuperas; del
-calor también se descansa junto a uno de tus módulos.
+TRAJE DE PROFUNDIDAD (del basalto al centro)
+Cada capa quema y aplasta más, y pide sus propias mejoras: son 21. Al pasar un
+límite sin su mejora vas más lento y luego pierdes vida. Sube un poco y te
+recuperas; del calor también se descansa junto a uno de tus módulos.
 El plano de cada mejora está en un campamento, dentro de una caverna: sigue la
 flecha blanca, el haz de luz, la campanilla y las lámparas del suelo. Con el
 plano, la mejora se hace en cualquier Taller. Cuenta para todo el grupo.
@@ -131,6 +135,9 @@ Los volcanes avisan antes de estallar: sal del aro y de las marcas del suelo.
 
 COOPERATIVO (hasta 8 personas)
 - Todos necesitan la misma versión del juego.
+- La voz llega a todo el grupo, estén donde estén, y no hay que comprar nada. En
+  Ajustes, Audio eliges entre mantener la tecla, micrófono siempre abierto (un
+  toque de T lo pone en silencio) o apagado, y ahí mismo lo puedes probar.
 - Quien aloja: Cooperativo, Crear expedición. Se abre una sala de espera donde
   van entrando los demás; el mundo está quieto hasta que pulsa COMENZAR. Quien
   llegue tarde también puede entrar. Ya jugando: Pausa, Abrir al cooperativo. La pausa muestra sus direcciones, con un botón para copiarlas.
