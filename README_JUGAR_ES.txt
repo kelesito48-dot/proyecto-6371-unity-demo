@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.10.0  (2026-12-29)
+﻿PROYECTO 6371  -  versión 0.11.0  (2026-12-30)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -68,8 +68,8 @@ ROBOTS (se compran en el garaje de la estación)
   las deja en el almacén más cercano: sin un almacén no trabaja. Mulita lleva esas
   cajas al terminal más cercano y las vende. Coloso y Muloso hacen lo mismo en lo más hondo y a lo grande.
 - Las cajas que prensa un robot se pagan un 50 % más, las venda Mulita o las lleves
-  tú en brazos a un terminal. Una de cada doce sale dorada y vale por tres. Si
-  pasas una a la mochila pierde el extra.
+  tú en brazos a un terminal. Una de cada doce sale dorada y vale por tres; con
+  Suerte dorada, en el árbol, salen más. Si pasas una a la mochila pierde el extra.
 - La tableta (I) enseña qué hace cada uno y a dónde van las cajas, y ahí les das
   órdenes y les marcas una zona.
 - Las mejoras se compran una a una en el garaje. Pelusa, Farol y Zancudo se
@@ -80,6 +80,19 @@ MÓDULOS (desde la roca compacta, a 120 m)
 mochila (E) y las cajas de los robots, y te las da (U); se amplía cuatro veces.
 Terminal vende sin subir, Taller mejora herramientas, Armería mejora tus armas y
 Garaje es para tus robots. Taller y Armería se abren juntos. El botón Guía de Construir enseña cada uno en marcha.
+
+ÁRBOL DE EXPEDICIÓN (B)
+Es de todo el grupo. Cada capa que alcanzas abre mejoras nuevas y deja subir de
+nivel las seis tarjetas de arriba. «Próxima meta» dice qué te conviene ahora.
+Con 2, 4 y todas las mejoras de una rama hay un premio.
+
+TRAJE DE PROFUNDIDAD (entre 130 y 500 km)
+El manto superior quema y aplasta. Hay cuatro límites: al pasar uno sin su
+mejora vas más lento y luego pierdes vida. Sube un poco y te recuperas; del
+calor también se descansa junto a uno de tus módulos.
+El plano de cada mejora está en un campamento, dentro de una caverna: sigue la
+flecha blanca, el haz de luz, la campanilla y las lámparas del suelo. Con el
+plano, la mejora se hace en cualquier Taller. Cuenta para todo el grupo.
 
 PELEAR
 Dentro de una caverna habitada se enciende el modo de batalla: un escudo por
