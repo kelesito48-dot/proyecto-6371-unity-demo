@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.12.1  (2026-12-30)
+﻿PROYECTO 6371  -  versión 0.13.0  (2026-12-31)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -12,8 +12,8 @@ CÓMO EMPEZAR
    SHA-256 publicado junto al ZIP sirve para eso.
 4. Pulsa NUEVA PARTIDA. La guía te enseña cada cosa cuando toca; Retroceso omite un paso.
    En la pausa tienes el Manual de expedición, con todo explicado.
-5. Una partida nueva abre con una historia de dos minutos (mantén Espacio para
-   saltarla) y una foto: arregla tu personaje, pulsa LISTO y empieza la partida.
+5. Una partida nueva abre con una historia de minuto y medio (mantén Espacio
+   para saltarla) y una foto: arregla tu personaje, pulsa LISTO y empieza la partida.
    Después se cambia cuando quieras en la pausa o el inventario, «Mi personaje».
    En grupo se dispara cuando todos están listos. La historia se puede volver a
    ver desde el menú principal o el manual.
