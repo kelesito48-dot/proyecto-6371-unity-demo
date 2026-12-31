@@ -1,4 +1,4 @@
-﻿PROYECTO 6371  -  versión 0.12.0  (2026-12-30)
+﻿PROYECTO 6371  -  versión 0.12.1  (2026-12-30)
 
 Excava desde la plaza hasta el centro de la Tierra, a 6.371 km. Vende lo que
 encuentras, mejora tu equipo, tiende tu red de cables y arma una flotilla de
@@ -18,6 +18,19 @@ CÓMO EMPEZAR
    En grupo se dispara cuando todos están listos. La historia se puede volver a
    ver desde el menú principal o el manual.
 La versión que tienes se lee abajo a la derecha en el menú principal.
+
+ACTUALIZAR SIN BAJAR OTRA CARPETA
+Con internet, el juego mira si hay una versión nueva al abrirlo y cada diez
+minutos, y avisa. Pulsa ACTUALIZAR en el menú principal, o Pausa, Actualizar el
+juego: baja solo lo que cambió, y al terminar pulsa REINICIAR. Se guarda la partida, se
+cambian los archivos en esta misma carpeta y el juego vuelve a abrirse. Tus
+partidas no se tocan, y si algo falla se queda la versión que tenías.
+- Mientras baja puedes seguir jugando.
+- Necesita sitio libre en el disco, como mucho otro tanto de lo que ocupa el juego.
+- Deja el juego en una carpeta tuya (Descargas, Documentos, el Escritorio): dentro
+  de Archivos de programa, Windows no le deja cambiar sus archivos.
+- El aviso se apaga en Ajustes, Juego. Solo lee la página de descargas del juego
+  en GitHub; no envía nada tuyo.
 
 REQUISITOS
 Windows 10 u 11 de 64 bits, una tarjeta gráfica con DirectX 11 o posterior y
@@ -180,8 +193,8 @@ SI NO CONECTA (lo que dice el juego y qué hacer)
    tiene reglas de acceso (Access controls) que solo dejan pasar ciertos puertos:
    aloja en uno de los permitidos (por ejemplo 7777) y que todos escriban ese.
 "Las versiones no coinciden..."
-   Los dos tienen que descargar el mismo ZIP. La versión está abajo a la derecha
-   en el menú principal.
+   Quien tenga la más vieja la actualiza desde el menú principal, abajo a la
+   derecha: Buscar actualizaciones.
 "La contraseña no es correcta." o "Demasiados intentos..."
    Pídela otra vez: distingue mayúsculas. Tras varios fallos, espera unos segundos.
 "La expedición está llena: 8 de 8 exploradores."
